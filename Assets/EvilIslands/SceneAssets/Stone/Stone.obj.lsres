@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "type": "StaticMesh",
+  "uid": "4464c2ac5e215b0eb35c23eda8beac0d",
+  "data": {
+    "name": "Stone",
+    "source": "Assets/EvilIslands/SceneAssets/Stone/Stone.obj",
+    "bakeNodes": false,
+    "slots": [
+      "uid:5f04f8799d795273b588cc33272dc190"
+    ]
+  }
+}

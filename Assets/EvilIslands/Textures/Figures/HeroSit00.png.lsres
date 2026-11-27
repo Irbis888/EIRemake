@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Texture",
+  "uid": "6335be6297c35c1984ab7fb0dd73579d",
+  "data": {
+    "name": "HeroSit00",
+    "source": "Assets/EvilIslands/Textures/Figures/HeroSit00.png"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "type": "StaticMesh",
+  "uid": "b96b727089025a9eb9515ea1f6e9586e",
+  "data": {
+    "name": "SingleStone01",
+    "source": "Assets/EvilIslands/Figures/SingleStone01/SingleStone01.dae",
+    "bakeNodes": true,
+    "importer": "EIrepack",
+    "sourceFigure": "nast6",
+    "sourceIndices": "DAE has no original FIG vertex-index mapping",
+    "slots": [
+      "uid:c2194475b4c15ce196eec663c307385d"
+    ]
+  }
+}

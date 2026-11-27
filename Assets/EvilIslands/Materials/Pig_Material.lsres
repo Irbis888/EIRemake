@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Material",
+  "uid": "353d921bf08f514f9dec42b7ca055f3c",
+  "data": {
+    "name": "Pig_Material",
+    "albedo": "uid:79ea7b9dbad455499c03fe78a192800d"
+  }
+}

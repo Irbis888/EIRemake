@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Texture",
+  "uid": "fe38e9634a545636a185f65cf5ee8cfa",
+  "data": {
+    "name": "OrcBridge00",
+    "source": "Assets/EvilIslands/Textures/Figures/OrcBridge00.png"
+  }
+}

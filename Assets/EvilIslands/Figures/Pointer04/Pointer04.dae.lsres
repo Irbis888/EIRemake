@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "type": "StaticMesh",
+  "uid": "79fd950a79ba5e12a3b96cc84231b914",
+  "data": {
+    "name": "Pointer04",
+    "source": "Assets/EvilIslands/Figures/Pointer04/Pointer04.dae",
+    "bakeNodes": true,
+    "importer": "EIrepack",
+    "sourceFigure": "stst149",
+    "sourceIndices": "DAE has no original FIG vertex-index mapping",
+    "slots": [
+      "uid:332e0c43e34c52e09c431361c5efed87",
+      "uid:332e0c43e34c52e09c431361c5efed87",
+      "uid:332e0c43e34c52e09c431361c5efed87",
+      "uid:332e0c43e34c52e09c431361c5efed87",
+      "uid:332e0c43e34c52e09c431361c5efed87",
+      "uid:332e0c43e34c52e09c431361c5efed87",
+      "uid:332e0c43e34c52e09c431361c5efed87",
+      "uid:332e0c43e34c52e09c431361c5efed87"
+    ]
+  }
+}

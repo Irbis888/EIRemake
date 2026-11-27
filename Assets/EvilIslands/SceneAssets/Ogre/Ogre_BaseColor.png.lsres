@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Texture",
+  "uid": "2d99c731c78652ef8f1a9b0c2276a7d1",
+  "data": {
+    "name": "Ogre_BaseColor",
+    "source": "Assets/EvilIslands/SceneAssets/Ogre/Ogre_BaseColor.png"
+  }
+}

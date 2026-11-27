@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "type": "StaticMesh",
+  "uid": "6a664c5417ac5aacbe0cf2a1d4fcf1bd",
+  "data": {
+    "name": "DgunColumnRuins01",
+    "source": "Assets/EvilIslands/Figures/DgunColumnRuins01/DgunColumnRuins01.dae",
+    "bakeNodes": true,
+    "importer": "EIrepack",
+    "sourceFigure": "stst13",
+    "sourceIndices": "DAE has no original FIG vertex-index mapping",
+    "slots": [
+      "uid:f8c742ffb57b5bbc9ea5cc6410a4123a",
+      "uid:f8c742ffb57b5bbc9ea5cc6410a4123a"
+    ]
+  }
+}

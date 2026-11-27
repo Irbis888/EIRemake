@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "type": "StaticMesh",
+  "uid": "d40eaccc7dba593a8580c7a22b5f0695",
+  "data": {
+    "name": "MenuColumn",
+    "source": "Assets/EvilIslands/Figures/MenuColumn/MenuColumn.dae",
+    "bakeNodes": true,
+    "importer": "EIrepack",
+    "sourceFigure": "unmoco2",
+    "sourceIndices": "DAE has no original FIG vertex-index mapping",
+    "slots": [
+      "uid:9ded3130cc2f5ed8b0a27d540efb6f92",
+      "uid:9ded3130cc2f5ed8b0a27d540efb6f92",
+      "uid:9ded3130cc2f5ed8b0a27d540efb6f92",
+      "uid:9ded3130cc2f5ed8b0a27d540efb6f92",
+      "uid:9ded3130cc2f5ed8b0a27d540efb6f92",
+      "uid:9ded3130cc2f5ed8b0a27d540efb6f92",
+      "uid:9ded3130cc2f5ed8b0a27d540efb6f92",
+      "uid:9ded3130cc2f5ed8b0a27d540efb6f92",
+      "uid:9ded3130cc2f5ed8b0a27d540efb6f92",
+      "uid:9ded3130cc2f5ed8b0a27d540efb6f92",
+      "uid:9ded3130cc2f5ed8b0a27d540efb6f92",
+      "uid:9ded3130cc2f5ed8b0a27d540efb6f92",
+      "uid:9ded3130cc2f5ed8b0a27d540efb6f92"
+    ]
+  }
+}

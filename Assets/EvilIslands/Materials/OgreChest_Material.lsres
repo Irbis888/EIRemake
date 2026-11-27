@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Material",
+  "uid": "3140a71ef81f5def92d0ddfa8f44fcd3",
+  "data": {
+    "name": "OgreChest_Material",
+    "albedo": "uid:871b28c936b35c9f8d9946f1c3325351"
+  }
+}

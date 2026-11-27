@@ -1,0 +1,34 @@
+{
+  "version": 2,
+  "type": "StaticMesh",
+  "uid": "4d8a2972bb4b5bcc9f0c4715b6429874",
+  "data": {
+    "name": "Lizardman",
+    "source": "Assets/EvilIslands/Figures/Lizardman/Lizardman.dae",
+    "bakeNodes": true,
+    "importer": "EIrepack",
+    "sourceFigure": "unmoli",
+    "sourceIndices": "DAE has no original FIG vertex-index mapping",
+    "slots": [
+      "uid:14d35643e96f5368b26dc2ad2e160609",
+      "uid:14d35643e96f5368b26dc2ad2e160609",
+      "uid:14d35643e96f5368b26dc2ad2e160609",
+      "uid:14d35643e96f5368b26dc2ad2e160609",
+      "uid:14d35643e96f5368b26dc2ad2e160609",
+      "uid:14d35643e96f5368b26dc2ad2e160609",
+      "uid:14d35643e96f5368b26dc2ad2e160609",
+      "uid:14d35643e96f5368b26dc2ad2e160609",
+      "uid:14d35643e96f5368b26dc2ad2e160609",
+      "uid:14d35643e96f5368b26dc2ad2e160609",
+      "uid:14d35643e96f5368b26dc2ad2e160609",
+      "uid:14d35643e96f5368b26dc2ad2e160609",
+      "uid:14d35643e96f5368b26dc2ad2e160609",
+      "uid:14d35643e96f5368b26dc2ad2e160609",
+      "uid:14d35643e96f5368b26dc2ad2e160609",
+      "uid:14d35643e96f5368b26dc2ad2e160609",
+      "uid:14d35643e96f5368b26dc2ad2e160609",
+      "uid:14d35643e96f5368b26dc2ad2e160609",
+      "uid:14d35643e96f5368b26dc2ad2e160609"
+    ]
+  }
+}

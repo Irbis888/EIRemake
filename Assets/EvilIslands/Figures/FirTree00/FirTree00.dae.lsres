@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "type": "StaticMesh",
+  "uid": "30d28c784fd655d1af92fba8381d53d2",
+  "data": {
+    "name": "FirTree00",
+    "source": "Assets/EvilIslands/Figures/FirTree00/FirTree00.dae",
+    "bakeNodes": true,
+    "importer": "EIrepack",
+    "sourceFigure": "nafltr59",
+    "sourceIndices": "DAE has no original FIG vertex-index mapping",
+    "slots": [
+      "uid:a4e5168d877b5014893ad4dcb0dec689",
+      "uid:a4e5168d877b5014893ad4dcb0dec689"
+    ]
+  }
+}

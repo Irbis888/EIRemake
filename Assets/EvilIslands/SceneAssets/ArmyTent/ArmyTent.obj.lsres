@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "type": "StaticMesh",
+  "uid": "01a7c3d56aa65f2b9ccddc2ebd9a006c",
+  "data": {
+    "name": "ArmyTent",
+    "source": "Assets/EvilIslands/SceneAssets/ArmyTent/ArmyTent.obj",
+    "bakeNodes": false,
+    "slots": [
+      "uid:2c08749ac730568db407a3c1a695e677"
+    ]
+  }
+}

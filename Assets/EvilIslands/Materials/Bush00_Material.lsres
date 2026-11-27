@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Material",
+  "uid": "a4e5168d877b5014893ad4dcb0dec689",
+  "data": {
+    "name": "Bush00_Material",
+    "albedo": "uid:302052649ba95537a455c824e2a694d1"
+  }
+}

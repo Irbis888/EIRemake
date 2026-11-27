@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "type": "StaticMesh",
+  "uid": "41366dd2f4b55d95b87b21c4c82649a9",
+  "data": {
+    "name": "Gate00",
+    "source": "Assets/EvilIslands/Figures/Gate00/Gate00.dae",
+    "bakeNodes": true,
+    "importer": "EIrepack",
+    "sourceFigure": "stga1",
+    "sourceIndices": "DAE has no original FIG vertex-index mapping",
+    "slots": [
+      "uid:1735b32810e858eba02521ee05fcaeb8",
+      "uid:1735b32810e858eba02521ee05fcaeb8",
+      "uid:1735b32810e858eba02521ee05fcaeb8",
+      "uid:1735b32810e858eba02521ee05fcaeb8",
+      "uid:1735b32810e858eba02521ee05fcaeb8"
+    ]
+  }
+}

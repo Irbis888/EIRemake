@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Material",
+  "uid": "0282cfaa53985e969d634ae0b0f54b09",
+  "data": {
+    "name": "CampFire00_Material",
+    "albedo": "uid:cbbfd518ca1c5517aa04a0226312627d"
+  }
+}

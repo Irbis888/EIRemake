@@ -1,0 +1,242 @@
+model_name: "Boar"
+actions_count: 9
+minimal_height: 0.3499999940395355
+average_height: 0.5370000004768372
+maximal_height: 1.024999976158142
+actions:
+  - action_name: "uattack01"
+    action_number: 0
+    weapons: NONE
+    allowed_states: ATTACK
+    action_type:
+      type: ATTACK
+      modifier: 10
+    animation_stage: UNIQUE
+    action_forms:
+      - STEPS
+      - HIT
+      - SFXES
+    action_probability: 100
+    animation_length: 36
+    movement_speed: 0.0
+    show_hide_frame_1: 0
+    show_hide_frame_2: 0
+    sound_frame_1: 7
+    sound_frame_2: 10
+    sound_frame_3: 19
+    sound_frame_4: 25
+    hit_frame: 4
+    special_sound_frame: 1
+    sound_id_1: 1
+    sound_id_2: 0
+    sound_id_3: 0
+    sound_id_4: 0
+  - action_name: "uattack02"
+    action_number: 1
+    weapons: NONE
+    allowed_states: ATTACK
+    action_type:
+      type: ATTACK
+      modifier: 10
+    animation_stage: UNIQUE
+    action_forms:
+      - STEPS
+      - HIT
+      - SFXES
+    action_probability: 50
+    animation_length: 29
+    movement_speed: 0.0
+    show_hide_frame_1: 0
+    show_hide_frame_2: 0
+    sound_frame_1: 4
+    sound_frame_2: 7
+    sound_frame_3: 16
+    sound_frame_4: 20
+    hit_frame: 7
+    special_sound_frame: 1
+    sound_id_1: 1
+    sound_id_2: 0
+    sound_id_3: 0
+    sound_id_4: 0
+  - action_name: "uattack03"
+    action_number: 2
+    weapons: NONE
+    allowed_states: ATTACK
+    action_type:
+      type: ATTACK
+      modifier: 14
+    animation_stage: UNIQUE
+    action_forms:
+      - STEPS
+      - HIT
+      - SFXES
+    action_probability: 100
+    animation_length: 38
+    movement_speed: 0.0
+    show_hide_frame_1: 0
+    show_hide_frame_2: 0
+    sound_frame_1: 9
+    sound_frame_2: 13
+    sound_frame_3: 21
+    sound_frame_4: 26
+    hit_frame: 6
+    special_sound_frame: 1
+    sound_id_1: 1
+    sound_id_2: 0
+    sound_id_3: 0
+    sound_id_4: 0
+  - action_name: "udeath01"
+    action_number: 3
+    weapons: NONE
+    allowed_states: ATTACK
+    action_type:
+      type: DEATH
+      modifier: 24
+    animation_stage: UNIQUE
+    action_forms:
+      - HIT
+      - SFXES
+    action_probability: 100
+    animation_length: 20
+    movement_speed: 0.0
+    show_hide_frame_1: 0
+    show_hide_frame_2: 0
+    sound_frame_1: 0
+    sound_frame_2: 0
+    sound_frame_3: 0
+    sound_frame_4: 0
+    hit_frame: 7
+    special_sound_frame: 1
+    sound_id_1: 1
+    sound_id_2: 2
+    sound_id_3: 3
+    sound_id_4: 0
+  - action_name: "udeath02"
+    action_number: 4
+    weapons: NONE
+    allowed_states: ATTACK
+    action_type:
+      type: DEATH
+      modifier: 24
+    animation_stage: UNIQUE
+    action_forms:
+      - HIT
+      - SFXES
+    action_probability: 100
+    animation_length: 20
+    movement_speed: 0.0
+    show_hide_frame_1: 0
+    show_hide_frame_2: 0
+    sound_frame_1: 0
+    sound_frame_2: 0
+    sound_frame_3: 0
+    sound_frame_4: 0
+    hit_frame: 15
+    special_sound_frame: 1
+    sound_id_1: 1
+    sound_id_2: 2
+    sound_id_3: 3
+    sound_id_4: 0
+  - action_name: "cidle"
+    action_number: 5
+    weapons: NONE
+    allowed_states: ATTACK
+    action_type:
+      type: IDLE
+      modifier: 1
+    animation_stage: CYCLE
+    action_forms:
+      - STEPS
+      - SFXES
+    action_probability: 100
+    animation_length: 27
+    movement_speed: 0.0
+    show_hide_frame_1: 0
+    show_hide_frame_2: 0
+    sound_frame_1: 4
+    sound_frame_2: 14
+    sound_frame_3: 0
+    sound_frame_4: 0
+    hit_frame: 0
+    special_sound_frame: 2
+    sound_id_1: 1
+    sound_id_2: 2
+    sound_id_3: 3
+    sound_id_4: 0
+  - action_name: "crun"
+    action_number: 6
+    weapons: NONE
+    allowed_states: ATTACK
+    action_type:
+      type: RUN
+      modifier: 0
+    animation_stage: CYCLE
+    action_forms:
+      - STEPS
+    action_probability: 100
+    animation_length: 8
+    movement_speed: 3.5531249046325684
+    show_hide_frame_1: 0
+    show_hide_frame_2: 0
+    sound_frame_1: 8
+    sound_frame_2: 0
+    sound_frame_3: 0
+    sound_frame_4: 0
+    hit_frame: 0
+    special_sound_frame: 0
+    sound_id_1: 0
+    sound_id_2: 0
+    sound_id_3: 0
+    sound_id_4: 0
+  - action_name: "cwalk"
+    action_number: 7
+    weapons: NONE
+    allowed_states: ATTACK
+    action_type:
+      type: WALK
+      modifier: 0
+    animation_stage: CYCLE
+    action_forms:
+      - STEPS
+    action_probability: 100
+    animation_length: 16
+    movement_speed: 0.5878124833106995
+    show_hide_frame_1: 0
+    show_hide_frame_2: 0
+    sound_frame_1: 6
+    sound_frame_2: 8
+    sound_frame_3: 14
+    sound_frame_4: 16
+    hit_frame: 0
+    special_sound_frame: 0
+    sound_id_1: 0
+    sound_id_2: 0
+    sound_id_3: 0
+    sound_id_4: 0
+  - action_name: "uhit"
+    action_number: 8
+    weapons: NONE
+    allowed_states: ATTACK
+    action_type:
+      type: SUFFER
+      modifier: 24
+    animation_stage: UNIQUE
+    action_forms:
+      - STEPS
+      - HIT
+      - SFXES
+    action_probability: 100
+    animation_length: 37
+    movement_speed: 0.0
+    show_hide_frame_1: 0
+    show_hide_frame_2: 0
+    sound_frame_1: 2
+    sound_frame_2: 4
+    sound_frame_3: 6
+    sound_frame_4: 8
+    hit_frame: 4
+    special_sound_frame: 1
+    sound_id_1: 1
+    sound_id_2: 2
+    sound_id_3: 3
+    sound_id_4: 0

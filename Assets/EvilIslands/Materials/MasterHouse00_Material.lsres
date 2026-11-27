@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Material",
+  "uid": "d97ecb1d517750338b42d56df6574774",
+  "data": {
+    "name": "MasterHouse00_Material",
+    "albedo": "uid:ca381646ad5957fd80ef9bf3e72d0520"
+  }
+}

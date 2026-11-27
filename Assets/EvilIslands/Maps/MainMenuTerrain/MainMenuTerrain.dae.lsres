@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "type": "StaticMesh",
+  "uid": "854caa59a1ef51f89f50aea03e45422a",
+  "data": {
+    "bakeNodes": true,
+    "sourceFigure": "zonemainmenunew",
+    "name": "MainMenuTerrain",
+    "source": "Assets/EvilIslands/Maps/MainMenuTerrain/MainMenuTerrain.dae",
+    "slots": [
+      "uid:ae6c4e77a8c35929ba1a6fe95fa10f19",
+      "uid:ae6c4e77a8c35929ba1a6fe95fa10f19",
+      "uid:ae6c4e77a8c35929ba1a6fe95fa10f19",
+      "uid:ae6c4e77a8c35929ba1a6fe95fa10f19",
+      "uid:ae6c4e77a8c35929ba1a6fe95fa10f19",
+      "uid:ae6c4e77a8c35929ba1a6fe95fa10f19",
+      "uid:ae6c4e77a8c35929ba1a6fe95fa10f19"
+    ]
+  }
+}

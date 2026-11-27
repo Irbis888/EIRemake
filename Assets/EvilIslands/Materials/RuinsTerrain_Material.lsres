@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Material",
+  "uid": "a64c6285d1975d9d8f19ef57563a55db",
+  "data": {
+    "name": "RuinsTerrain_Material",
+    "albedo": "uid:8a5dd55c812f5666a5a14e839047693c"
+  }
+}

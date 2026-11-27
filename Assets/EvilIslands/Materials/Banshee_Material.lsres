@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Material",
+  "uid": "0ff8f4dfa1a65e0a8ce7b560d130aff2",
+  "data": {
+    "name": "Banshee_Material",
+    "albedo": "uid:1e10afc3afdd5474b956b1464ec618e9"
+  }
+}

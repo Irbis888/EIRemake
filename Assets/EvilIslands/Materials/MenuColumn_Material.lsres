@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Material",
+  "uid": "9ded3130cc2f5ed8b0a27d540efb6f92",
+  "data": {
+    "name": "MenuColumn_Material",
+    "albedo": "uid:076b4aa0ef985f4a8ad9f2cb1692da86"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "type": "StaticMesh",
+  "uid": "30649957a6be56e3896132e492d365b6",
+  "data": {
+    "name": "Skin01",
+    "source": "Assets/EvilIslands/Figures/Skin01/Skin01.dae",
+    "bakeNodes": true,
+    "importer": "EIrepack",
+    "sourceFigure": "stst14",
+    "sourceIndices": "DAE has no original FIG vertex-index mapping",
+    "slots": [
+      "uid:59b1948f61ae569ca2dcde7d403d8662"
+    ]
+  }
+}

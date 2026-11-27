@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Material",
+  "uid": "d8a4399e1a9f5dc298e9807b7fea165e",
+  "data": {
+    "name": "NewSkin00_Material",
+    "albedo": "uid:1f22d5c257da5799986f6294fd451b06"
+  }
+}

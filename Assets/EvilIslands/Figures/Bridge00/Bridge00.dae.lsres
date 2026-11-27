@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "type": "StaticMesh",
+  "uid": "3ba1ac033db65c64b6933aa92d5a2ff3",
+  "data": {
+    "name": "Bridge00",
+    "source": "Assets/EvilIslands/Figures/Bridge00/Bridge00.dae",
+    "bakeNodes": true,
+    "importer": "EIrepack",
+    "sourceFigure": "stbr1",
+    "sourceIndices": "DAE has no original FIG vertex-index mapping",
+    "slots": [
+      "uid:332e0c43e34c52e09c431361c5efed87",
+      "uid:332e0c43e34c52e09c431361c5efed87",
+      "uid:332e0c43e34c52e09c431361c5efed87",
+      "uid:332e0c43e34c52e09c431361c5efed87",
+      "uid:332e0c43e34c52e09c431361c5efed87"
+    ]
+  }
+}

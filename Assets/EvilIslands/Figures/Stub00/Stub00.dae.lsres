@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "type": "StaticMesh",
+  "uid": "09878d2d022d59b0b4875c32d35be5cf",
+  "data": {
+    "name": "Stub00",
+    "source": "Assets/EvilIslands/Figures/Stub00/Stub00.dae",
+    "bakeNodes": true,
+    "importer": "EIrepack",
+    "sourceFigure": "nafltr21",
+    "sourceIndices": "DAE has no original FIG vertex-index mapping",
+    "slots": [
+      "uid:a4e5168d877b5014893ad4dcb0dec689"
+    ]
+  }
+}

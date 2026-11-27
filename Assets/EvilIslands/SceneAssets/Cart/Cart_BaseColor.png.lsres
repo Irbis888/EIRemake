@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Texture",
+  "uid": "e78435dd59e65810960533dd597412b5",
+  "data": {
+    "name": "Cart_BaseColor",
+    "source": "Assets/EvilIslands/SceneAssets/Cart/Cart_BaseColor.png"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Material",
+  "uid": "a884d3a57e0454c7b632aa3eb59e732c",
+  "data": {
+    "name": "OrcBridge00_Material",
+    "albedo": "uid:fe38e9634a545636a185f65cf5ee8cfa"
+  }
+}

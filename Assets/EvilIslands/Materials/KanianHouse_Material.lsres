@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Material",
+  "uid": "a9e6b5c3a16d5a3897ac06770a574c44",
+  "data": {
+    "name": "KanianHouse_Material",
+    "albedo": "uid:d3b54f36ef27513cadb92aae921b1353"
+  }
+}

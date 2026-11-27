@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Material",
+  "uid": "45b425e09f655b0f9dbdd2bb5b3573d3",
+  "data": {
+    "name": "MediumWall00Fence02_Material",
+    "albedo": "uid:60ccd41b719c523a90520637f9c184b0"
+  }
+}

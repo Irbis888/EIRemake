@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "type": "StaticMesh",
+  "uid": "7dc55de45f8e54e5a1e683271ab48ea8",
+  "data": {
+    "name": "Bush00",
+    "source": "Assets/EvilIslands/Figures/Bush00/Bush00.dae",
+    "bakeNodes": true,
+    "importer": "EIrepack",
+    "sourceFigure": "naflbu6",
+    "sourceIndices": "DAE has no original FIG vertex-index mapping",
+    "slots": [
+      "uid:a4e5168d877b5014893ad4dcb0dec689"
+    ]
+  }
+}

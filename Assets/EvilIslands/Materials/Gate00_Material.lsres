@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Material",
+  "uid": "1735b32810e858eba02521ee05fcaeb8",
+  "data": {
+    "name": "Gate00_Material",
+    "albedo": "uid:979cb46b72c256b29a5594b471574b37"
+  }
+}

@@ -1,0 +1,414 @@
+model_name: "mainMenu00"
+actions_count: 17
+minimal_height: 0.5090000033378601
+average_height: 1.0180000066757202
+maximal_height: 1.0210000276565552
+actions:
+  - action_name: "cidle"
+    action_number: 0
+    weapons: NONE
+    allowed_states: ATTACK
+    action_type:
+      type: IDLE
+      modifier: 1
+    animation_stage: CYCLE
+    action_forms: NONE
+    action_probability: 100
+    animation_length: 1
+    movement_speed: 0.0
+    show_hide_frame_1: 0
+    show_hide_frame_2: 0
+    sound_frame_1: 0
+    sound_frame_2: 0
+    sound_frame_3: 0
+    sound_frame_4: 0
+    hit_frame: 0
+    special_sound_frame: 0
+    sound_id_1: 0
+    sound_id_2: 0
+    sound_id_3: 0
+    sound_id_4: 0
+  - action_name: "uspecial01"
+    action_number: 1
+    weapons: NONE
+    allowed_states: ATTACK
+    action_type:
+      type: SPECIAL
+      modifier: 1
+    animation_stage: UNIQUE
+    action_forms: NONE
+    action_probability: 100
+    animation_length: 2
+    movement_speed: 0.0
+    show_hide_frame_1: 0
+    show_hide_frame_2: 0
+    sound_frame_1: 0
+    sound_frame_2: 0
+    sound_frame_3: 0
+    sound_frame_4: 0
+    hit_frame: 0
+    special_sound_frame: 0
+    sound_id_1: 0
+    sound_id_2: 0
+    sound_id_3: 0
+    sound_id_4: 0
+  - action_name: "uspecial02"
+    action_number: 2
+    weapons: NONE
+    allowed_states: ATTACK
+    action_type:
+      type: SPECIAL
+      modifier: 2
+    animation_stage: UNIQUE
+    action_forms: NONE
+    action_probability: 100
+    animation_length: 2
+    movement_speed: 0.0
+    show_hide_frame_1: 0
+    show_hide_frame_2: 0
+    sound_frame_1: 0
+    sound_frame_2: 0
+    sound_frame_3: 0
+    sound_frame_4: 0
+    hit_frame: 0
+    special_sound_frame: 0
+    sound_id_1: 0
+    sound_id_2: 0
+    sound_id_3: 0
+    sound_id_4: 0
+  - action_name: "uspecial03"
+    action_number: 3
+    weapons: NONE
+    allowed_states: ATTACK
+    action_type:
+      type: SPECIAL
+      modifier: 3
+    animation_stage: UNIQUE
+    action_forms: NONE
+    action_probability: 100
+    animation_length: 2
+    movement_speed: 0.0
+    show_hide_frame_1: 0
+    show_hide_frame_2: 0
+    sound_frame_1: 0
+    sound_frame_2: 0
+    sound_frame_3: 0
+    sound_frame_4: 0
+    hit_frame: 0
+    special_sound_frame: 0
+    sound_id_1: 0
+    sound_id_2: 0
+    sound_id_3: 0
+    sound_id_4: 0
+  - action_name: "uspecial04"
+    action_number: 4
+    weapons: NONE
+    allowed_states: ATTACK
+    action_type:
+      type: SPECIAL
+      modifier: 4
+    animation_stage: UNIQUE
+    action_forms: NONE
+    action_probability: 100
+    animation_length: 2
+    movement_speed: 0.0
+    show_hide_frame_1: 0
+    show_hide_frame_2: 0
+    sound_frame_1: 0
+    sound_frame_2: 0
+    sound_frame_3: 0
+    sound_frame_4: 0
+    hit_frame: 0
+    special_sound_frame: 0
+    sound_id_1: 0
+    sound_id_2: 0
+    sound_id_3: 0
+    sound_id_4: 0
+  - action_name: "uspecial05"
+    action_number: 5
+    weapons: NONE
+    allowed_states: ATTACK
+    action_type:
+      type: SPECIAL
+      modifier: 5
+    animation_stage: UNIQUE
+    action_forms: NONE
+    action_probability: 100
+    animation_length: 2
+    movement_speed: 0.0
+    show_hide_frame_1: 0
+    show_hide_frame_2: 0
+    sound_frame_1: 0
+    sound_frame_2: 0
+    sound_frame_3: 0
+    sound_frame_4: 0
+    hit_frame: 0
+    special_sound_frame: 0
+    sound_id_1: 0
+    sound_id_2: 0
+    sound_id_3: 0
+    sound_id_4: 0
+  - action_name: "uspecial06"
+    action_number: 6
+    weapons: NONE
+    allowed_states: ATTACK
+    action_type:
+      type: SPECIAL
+      modifier: 6
+    animation_stage: UNIQUE
+    action_forms: NONE
+    action_probability: 100
+    animation_length: 2
+    movement_speed: 0.0
+    show_hide_frame_1: 0
+    show_hide_frame_2: 0
+    sound_frame_1: 0
+    sound_frame_2: 0
+    sound_frame_3: 0
+    sound_frame_4: 0
+    hit_frame: 0
+    special_sound_frame: 0
+    sound_id_1: 0
+    sound_id_2: 0
+    sound_id_3: 0
+    sound_id_4: 0
+  - action_name: "uspecial07"
+    action_number: 7
+    weapons: NONE
+    allowed_states: ATTACK
+    action_type:
+      type: SPECIAL
+      modifier: 7
+    animation_stage: UNIQUE
+    action_forms: NONE
+    action_probability: 100
+    animation_length: 2
+    movement_speed: 0.0
+    show_hide_frame_1: 0
+    show_hide_frame_2: 0
+    sound_frame_1: 0
+    sound_frame_2: 0
+    sound_frame_3: 0
+    sound_frame_4: 0
+    hit_frame: 0
+    special_sound_frame: 0
+    sound_id_1: 0
+    sound_id_2: 0
+    sound_id_3: 0
+    sound_id_4: 0
+  - action_name: "uspecial08"
+    action_number: 8
+    weapons: NONE
+    allowed_states: ATTACK
+    action_type:
+      type: SPECIAL
+      modifier: 8
+    animation_stage: UNIQUE
+    action_forms: NONE
+    action_probability: 100
+    animation_length: 2
+    movement_speed: 0.0
+    show_hide_frame_1: 0
+    show_hide_frame_2: 0
+    sound_frame_1: 0
+    sound_frame_2: 0
+    sound_frame_3: 0
+    sound_frame_4: 0
+    hit_frame: 0
+    special_sound_frame: 0
+    sound_id_1: 0
+    sound_id_2: 0
+    sound_id_3: 0
+    sound_id_4: 0
+  - action_name: "uspecial09"
+    action_number: 9
+    weapons: NONE
+    allowed_states: ATTACK
+    action_type:
+      type: SPECIAL
+      modifier: 9
+    animation_stage: UNIQUE
+    action_forms: NONE
+    action_probability: 100
+    animation_length: 2
+    movement_speed: 0.0
+    show_hide_frame_1: 0
+    show_hide_frame_2: 0
+    sound_frame_1: 0
+    sound_frame_2: 0
+    sound_frame_3: 0
+    sound_frame_4: 0
+    hit_frame: 0
+    special_sound_frame: 0
+    sound_id_1: 0
+    sound_id_2: 0
+    sound_id_3: 0
+    sound_id_4: 0
+  - action_name: "uspecial10"
+    action_number: 10
+    weapons: NONE
+    allowed_states: ATTACK
+    action_type:
+      type: SPECIAL
+      modifier: 10
+    animation_stage: UNIQUE
+    action_forms: NONE
+    action_probability: 100
+    animation_length: 2
+    movement_speed: 0.0
+    show_hide_frame_1: 0
+    show_hide_frame_2: 0
+    sound_frame_1: 0
+    sound_frame_2: 0
+    sound_frame_3: 0
+    sound_frame_4: 0
+    hit_frame: 0
+    special_sound_frame: 0
+    sound_id_1: 0
+    sound_id_2: 0
+    sound_id_3: 0
+    sound_id_4: 0
+  - action_name: "uspecial11"
+    action_number: 11
+    weapons: NONE
+    allowed_states: ATTACK
+    action_type:
+      type: SPECIAL
+      modifier: 11
+    animation_stage: UNIQUE
+    action_forms: NONE
+    action_probability: 100
+    animation_length: 2
+    movement_speed: 0.0
+    show_hide_frame_1: 0
+    show_hide_frame_2: 0
+    sound_frame_1: 0
+    sound_frame_2: 0
+    sound_frame_3: 0
+    sound_frame_4: 0
+    hit_frame: 0
+    special_sound_frame: 0
+    sound_id_1: 0
+    sound_id_2: 0
+    sound_id_3: 0
+    sound_id_4: 0
+  - action_name: "uspecial12"
+    action_number: 12
+    weapons: NONE
+    allowed_states: ATTACK
+    action_type:
+      type: SPECIAL
+      modifier: 12
+    animation_stage: UNIQUE
+    action_forms: NONE
+    action_probability: 100
+    animation_length: 2
+    movement_speed: 0.0
+    show_hide_frame_1: 0
+    show_hide_frame_2: 0
+    sound_frame_1: 0
+    sound_frame_2: 0
+    sound_frame_3: 0
+    sound_frame_4: 0
+    hit_frame: 0
+    special_sound_frame: 0
+    sound_id_1: 0
+    sound_id_2: 0
+    sound_id_3: 0
+    sound_id_4: 0
+  - action_name: "uspecial13"
+    action_number: 13
+    weapons: NONE
+    allowed_states: ATTACK
+    action_type:
+      type: SPECIAL
+      modifier: 13
+    animation_stage: UNIQUE
+    action_forms: NONE
+    action_probability: 100
+    animation_length: 2
+    movement_speed: 0.0
+    show_hide_frame_1: 0
+    show_hide_frame_2: 0
+    sound_frame_1: 0
+    sound_frame_2: 0
+    sound_frame_3: 0
+    sound_frame_4: 0
+    hit_frame: 0
+    special_sound_frame: 0
+    sound_id_1: 0
+    sound_id_2: 0
+    sound_id_3: 0
+    sound_id_4: 0
+  - action_name: "uspecial14"
+    action_number: 14
+    weapons: NONE
+    allowed_states: ATTACK
+    action_type:
+      type: SPECIAL
+      modifier: 14
+    animation_stage: UNIQUE
+    action_forms: NONE
+    action_probability: 100
+    animation_length: 2
+    movement_speed: 0.0
+    show_hide_frame_1: 0
+    show_hide_frame_2: 0
+    sound_frame_1: 0
+    sound_frame_2: 0
+    sound_frame_3: 0
+    sound_frame_4: 0
+    hit_frame: 0
+    special_sound_frame: 0
+    sound_id_1: 0
+    sound_id_2: 0
+    sound_id_3: 0
+    sound_id_4: 0
+  - action_name: "uspecial15"
+    action_number: 15
+    weapons: NONE
+    allowed_states: ATTACK
+    action_type:
+      type: SPECIAL
+      modifier: 15
+    animation_stage: UNIQUE
+    action_forms: NONE
+    action_probability: 100
+    animation_length: 2
+    movement_speed: 0.0
+    show_hide_frame_1: 0
+    show_hide_frame_2: 0
+    sound_frame_1: 0
+    sound_frame_2: 0
+    sound_frame_3: 0
+    sound_frame_4: 0
+    hit_frame: 0
+    special_sound_frame: 0
+    sound_id_1: 0
+    sound_id_2: 0
+    sound_id_3: 0
+    sound_id_4: 0
+  - action_name: "uspecial16"
+    action_number: 16
+    weapons: NONE
+    allowed_states: ATTACK
+    action_type:
+      type: SPECIAL
+      modifier: 16
+    animation_stage: UNIQUE
+    action_forms: NONE
+    action_probability: 100
+    animation_length: 2
+    movement_speed: 0.0
+    show_hide_frame_1: 0
+    show_hide_frame_2: 0
+    sound_frame_1: 0
+    sound_frame_2: 0
+    sound_frame_3: 0
+    sound_frame_4: 0
+    hit_frame: 0
+    special_sound_frame: 0
+    sound_id_1: 0
+    sound_id_2: 0
+    sound_id_3: 0
+    sound_id_4: 0

@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Texture",
+  "uid": "c808b39ae9f4517fbf5e91159b48ea35",
+  "data": {
+    "name": "Stone02",
+    "source": "Assets/EvilIslands/Textures/Figures/Stone02.png"
+  }
+}

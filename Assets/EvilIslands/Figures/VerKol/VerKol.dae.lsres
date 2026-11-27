@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "type": "StaticMesh",
+  "uid": "d64b4f8bd58f52189c57bf2942899abf",
+  "data": {
+    "name": "VerKol",
+    "source": "Assets/EvilIslands/Figures/VerKol/VerKol.dae",
+    "bakeNodes": true,
+    "importer": "EIrepack",
+    "sourceFigure": "stbr7",
+    "sourceIndices": "DAE has no original FIG vertex-index mapping",
+    "slots": [
+      "uid:a884d3a57e0454c7b632aa3eb59e732c",
+      "uid:a884d3a57e0454c7b632aa3eb59e732c"
+    ]
+  }
+}

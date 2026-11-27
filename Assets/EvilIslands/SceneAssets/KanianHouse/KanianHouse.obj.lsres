@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "type": "StaticMesh",
+  "uid": "ea47a2b99b21596fa1f5ad0ac435bf62",
+  "data": {
+    "name": "KanianHouse",
+    "source": "Assets/EvilIslands/SceneAssets/KanianHouse/KanianHouse.obj",
+    "bakeNodes": false,
+    "slots": [
+      "uid:a9e6b5c3a16d5a3897ac06770a574c44"
+    ]
+  }
+}

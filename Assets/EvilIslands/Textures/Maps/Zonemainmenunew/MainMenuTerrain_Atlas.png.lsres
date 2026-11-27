@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Texture",
+  "uid": "722b5809e7e359f5970de8d2e92231ba",
+  "data": {
+    "name": "MainMenuTerrain_Atlas",
+    "source": "Assets/EvilIslands/Textures/Maps/Zonemainmenunew/MainMenuTerrain_Atlas.png"
+  }
+}

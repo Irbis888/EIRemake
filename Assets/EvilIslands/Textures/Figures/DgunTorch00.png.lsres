@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Texture",
+  "uid": "e9ab88b55bd452bd8256a6100a05a6d7",
+  "data": {
+    "name": "DgunTorch00",
+    "source": "Assets/EvilIslands/Textures/Figures/DgunTorch00.png"
+  }
+}

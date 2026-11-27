@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Material",
+  "uid": "bb7c3a3190f25901b05bfa257ddbde6b",
+  "data": {
+    "name": "Wolf_Material",
+    "albedo": "uid:77f2accaf6f854448f93685d408240f0"
+  }
+}

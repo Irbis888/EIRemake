@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Texture",
+  "uid": "8a5dd55c812f5666a5a14e839047693c",
+  "data": {
+    "name": "RuinsTerrain_Atlas",
+    "source": "Assets/EvilIslands/Textures/Maps/Zone1/RuinsTerrain_Atlas.png"
+  }
+}

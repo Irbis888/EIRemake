@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Material",
+  "uid": "f6948d6b3f04515294cea6842712f391",
+  "data": {
+    "name": "LightWall00Fence00_Material",
+    "albedo": "uid:ba8aa9a70552501288f0cbb5712a35b5"
+  }
+}

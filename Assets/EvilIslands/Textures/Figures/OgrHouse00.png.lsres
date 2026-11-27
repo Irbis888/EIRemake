@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Texture",
+  "uid": "3c707720e0c85af8a77541b4f6fb4c6e",
+  "data": {
+    "name": "OgrHouse00",
+    "source": "Assets/EvilIslands/Textures/Figures/OgrHouse00.png"
+  }
+}

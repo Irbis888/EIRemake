@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Material",
+  "uid": "9f6443211e80524693769d90aa0cdafb",
+  "data": {
+    "name": "Hermit_Material",
+    "albedo": "uid:78b55f8526005c98bd55dc20f06bfbd3"
+  }
+}

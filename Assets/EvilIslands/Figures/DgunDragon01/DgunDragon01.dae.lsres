@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "type": "StaticMesh",
+  "uid": "a7c49b65420a533080166678d2eb215a",
+  "data": {
+    "name": "DgunDragon01",
+    "source": "Assets/EvilIslands/Figures/DgunDragon01/DgunDragon01.dae",
+    "bakeNodes": true,
+    "importer": "EIrepack",
+    "sourceFigure": "stst26",
+    "sourceIndices": "DAE has no original FIG vertex-index mapping",
+    "slots": [
+      "uid:e55e131456cf5973bf9be7f300b3a0d7"
+    ]
+  }
+}

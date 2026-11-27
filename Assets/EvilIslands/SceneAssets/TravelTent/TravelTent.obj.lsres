@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "type": "StaticMesh",
+  "uid": "d14760c969725922a73d643e0ef32cae",
+  "data": {
+    "name": "TravelTent",
+    "source": "Assets/EvilIslands/SceneAssets/TravelTent/TravelTent.obj",
+    "bakeNodes": false,
+    "slots": [
+      "uid:c0dba22d98dc5db0a149ddf3776ec94a"
+    ]
+  }
+}

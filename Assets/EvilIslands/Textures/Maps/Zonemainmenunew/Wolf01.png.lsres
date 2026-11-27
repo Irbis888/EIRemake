@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Texture",
+  "uid": "9f5e0195eafb5747948bcb33775179f0",
+  "data": {
+    "name": "Wolf01",
+    "source": "Assets/EvilIslands/Textures/Maps/Zonemainmenunew/Wolf01.png"
+  }
+}

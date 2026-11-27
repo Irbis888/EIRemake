@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Texture",
+  "uid": "eaddd63f06b55903addc934a2574f02d",
+  "data": {
+    "name": "HumanHouse01",
+    "source": "Assets/EvilIslands/Textures/Figures/HumanHouse01.png"
+  }
+}

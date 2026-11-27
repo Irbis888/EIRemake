@@ -1,0 +1,338 @@
+model_name: "Ogre"
+actions_count: 13
+minimal_height: 1.121999979019165
+average_height: 1.9839999675750732
+maximal_height: 1.9839999675750732
+actions:
+  - action_name: "uattack01"
+    action_number: 0
+    weapons: NONE
+    allowed_states: ATTACK
+    action_type:
+      type: ATTACK
+      modifier: 10
+    animation_stage: UNIQUE
+    action_forms:
+      - HIT
+      - SFXES
+    action_probability: 100
+    animation_length: 28
+    movement_speed: 0.0
+    show_hide_frame_1: 0
+    show_hide_frame_2: 0
+    sound_frame_1: 0
+    sound_frame_2: 0
+    sound_frame_3: 0
+    sound_frame_4: 0
+    hit_frame: 19
+    special_sound_frame: 10
+    sound_id_1: 1
+    sound_id_2: 2
+    sound_id_3: 3
+    sound_id_4: 4
+  - action_name: "uattack02"
+    action_number: 1
+    weapons: NONE
+    allowed_states: ATTACK
+    action_type:
+      type: ATTACK
+      modifier: 10
+    animation_stage: UNIQUE
+    action_forms:
+      - HIT
+      - SFXES
+    action_probability: 100
+    animation_length: 30
+    movement_speed: 0.0
+    show_hide_frame_1: 0
+    show_hide_frame_2: 0
+    sound_frame_1: 0
+    sound_frame_2: 0
+    sound_frame_3: 0
+    sound_frame_4: 0
+    hit_frame: 21
+    special_sound_frame: 10
+    sound_id_1: 1
+    sound_id_2: 2
+    sound_id_3: 3
+    sound_id_4: 4
+  - action_name: "udeath01"
+    action_number: 2
+    weapons: NONE
+    allowed_states: ATTACK
+    action_type:
+      type: DEATH
+      modifier: 24
+    animation_stage: UNIQUE
+    action_forms:
+      - HIT
+      - SFXES
+    action_probability: 100
+    animation_length: 17
+    movement_speed: 0.0
+    show_hide_frame_1: 0
+    show_hide_frame_2: 0
+    sound_frame_1: 0
+    sound_frame_2: 0
+    sound_frame_3: 0
+    sound_frame_4: 0
+    hit_frame: 6
+    special_sound_frame: 1
+    sound_id_1: 1
+    sound_id_2: 2
+    sound_id_3: 3
+    sound_id_4: 0
+  - action_name: "udeath02"
+    action_number: 3
+    weapons: NONE
+    allowed_states: REST
+    action_type:
+      type: DEATH
+      modifier: 24
+    animation_stage: UNIQUE
+    action_forms:
+      - HIT
+      - SFXES
+    action_probability: 100
+    animation_length: 19
+    movement_speed: 0.0
+    show_hide_frame_1: 0
+    show_hide_frame_2: 0
+    sound_frame_1: 0
+    sound_frame_2: 0
+    sound_frame_3: 0
+    sound_frame_4: 0
+    hit_frame: 16
+    special_sound_frame: 1
+    sound_id_1: 1
+    sound_id_2: 2
+    sound_id_3: 3
+    sound_id_4: 0
+  - action_name: "udeath03"
+    action_number: 4
+    weapons: NONE
+    allowed_states: ATTACK
+    action_type:
+      type: DEATH
+      modifier: 25
+    animation_stage: UNIQUE
+    action_forms:
+      - HIT
+      - SFXES
+    action_probability: 100
+    animation_length: 19
+    movement_speed: 0.0
+    show_hide_frame_1: 0
+    show_hide_frame_2: 0
+    sound_frame_1: 0
+    sound_frame_2: 0
+    sound_frame_3: 0
+    sound_frame_4: 0
+    hit_frame: 17
+    special_sound_frame: 1
+    sound_id_1: 1
+    sound_id_2: 2
+    sound_id_3: 3
+    sound_id_4: 0
+  - action_name: "cidle"
+    action_number: 5
+    weapons: NONE
+    allowed_states: ATTACK
+    action_type:
+      type: IDLE
+      modifier: 1
+    animation_stage: CYCLE
+    action_forms:
+      - HIT
+      - SFXES
+    action_probability: 100
+    animation_length: 57
+    movement_speed: 0.0
+    show_hide_frame_1: 0
+    show_hide_frame_2: 0
+    sound_frame_1: 0
+    sound_frame_2: 0
+    sound_frame_3: 0
+    sound_frame_4: 0
+    hit_frame: 26
+    special_sound_frame: 1
+    sound_id_1: 1
+    sound_id_2: 0
+    sound_id_3: 0
+    sound_id_4: 0
+  - action_name: "cwalk"
+    action_number: 6
+    weapons: NONE
+    allowed_states: ATTACK
+    action_type:
+      type: WALK
+      modifier: 0
+    animation_stage: CYCLE
+    action_forms:
+      - STEPS
+    action_probability: 100
+    animation_length: 26
+    movement_speed: 1.8657692670822144
+    show_hide_frame_1: 0
+    show_hide_frame_2: 0
+    sound_frame_1: 5
+    sound_frame_2: 18
+    sound_frame_3: 0
+    sound_frame_4: 0
+    hit_frame: 0
+    special_sound_frame: 0
+    sound_id_1: 0
+    sound_id_2: 0
+    sound_id_3: 0
+    sound_id_4: 0
+  - action_name: "crun"
+    action_number: 7
+    weapons: NONE
+    allowed_states: ATTACK
+    action_type:
+      type: RUN
+      modifier: 0
+    animation_stage: CYCLE
+    action_forms:
+      - STEPS
+    action_probability: 100
+    animation_length: 14
+    movement_speed: 9.005356788635254
+    show_hide_frame_1: 0
+    show_hide_frame_2: 0
+    sound_frame_1: 4
+    sound_frame_2: 11
+    sound_frame_3: 0
+    sound_frame_4: 0
+    hit_frame: 0
+    special_sound_frame: 0
+    sound_id_1: 0
+    sound_id_2: 0
+    sound_id_3: 0
+    sound_id_4: 0
+  - action_name: "uhit01"
+    action_number: 8
+    weapons: NONE
+    allowed_states: ATTACK
+    action_type:
+      type: SUFFER
+      modifier: 24
+    animation_stage: UNIQUE
+    action_forms:
+      - SFXES
+    action_probability: 100
+    animation_length: 18
+    movement_speed: 0.0
+    show_hide_frame_1: 0
+    show_hide_frame_2: 0
+    sound_frame_1: 0
+    sound_frame_2: 0
+    sound_frame_3: 0
+    sound_frame_4: 0
+    hit_frame: 0
+    special_sound_frame: 1
+    sound_id_1: 1
+    sound_id_2: 2
+    sound_id_3: 3
+    sound_id_4: 4
+  - action_name: "uhit02"
+    action_number: 9
+    weapons: NONE
+    allowed_states: REST
+    action_type:
+      type: SUFFER
+      modifier: 24
+    animation_stage: UNIQUE
+    action_forms:
+      - STEPS
+      - HIT
+      - SFXES
+    action_probability: 100
+    animation_length: 15
+    movement_speed: 0.0
+    show_hide_frame_1: 0
+    show_hide_frame_2: 0
+    sound_frame_1: 4
+    sound_frame_2: 0
+    sound_frame_3: 0
+    sound_frame_4: 0
+    hit_frame: 3
+    special_sound_frame: 1
+    sound_id_1: 1
+    sound_id_2: 2
+    sound_id_3: 3
+    sound_id_4: 4
+  - action_name: "ucross01"
+    action_number: 10
+    weapons: NONE
+    allowed_states: ATTACK
+    action_type:
+      type: CROSS
+      modifier: 5
+    animation_stage: UNIQUE
+    action_forms: NONE
+    action_probability: 100
+    animation_length: 20
+    movement_speed: 0.0
+    show_hide_frame_1: 0
+    show_hide_frame_2: 0
+    sound_frame_1: 0
+    sound_frame_2: 0
+    sound_frame_3: 0
+    sound_frame_4: 0
+    hit_frame: 0
+    special_sound_frame: 0
+    sound_id_1: 0
+    sound_id_2: 0
+    sound_id_3: 0
+    sound_id_4: 0
+  - action_name: "ucross02"
+    action_number: 11
+    weapons: NONE
+    allowed_states: REST
+    action_type:
+      type: CROSS
+      modifier: 2
+    animation_stage: UNIQUE
+    action_forms:
+      - STEPS
+    action_probability: 100
+    animation_length: 11
+    movement_speed: 0.0
+    show_hide_frame_1: 0
+    show_hide_frame_2: 0
+    sound_frame_1: 9
+    sound_frame_2: 0
+    sound_frame_3: 0
+    sound_frame_4: 0
+    hit_frame: 0
+    special_sound_frame: 0
+    sound_id_1: 0
+    sound_id_2: 0
+    sound_id_3: 0
+    sound_id_4: 0
+  - action_name: "crest"
+    action_number: 12
+    weapons: NONE
+    allowed_states: REST
+    action_type:
+      type: IDLE
+      modifier: 1
+    animation_stage: CYCLE
+    action_forms:
+      - HIT
+    action_probability: 100
+    animation_length: 50
+    movement_speed: 0.0
+    show_hide_frame_1: 0
+    show_hide_frame_2: 0
+    sound_frame_1: 0
+    sound_frame_2: 0
+    sound_frame_3: 0
+    sound_frame_4: 0
+    hit_frame: 26
+    special_sound_frame: 0
+    sound_id_1: 0
+    sound_id_2: 0
+    sound_id_3: 0
+    sound_id_4: 0

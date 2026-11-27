@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "type": "StaticMesh",
+  "uid": "20f71eb7b41d5ab7887f9bb84ac2b809",
+  "data": {
+    "name": "FakeBox00",
+    "source": "Assets/EvilIslands/Figures/FakeBox00/FakeBox00.dae",
+    "bakeNodes": true,
+    "importer": "EIrepack",
+    "sourceFigure": "stst151",
+    "sourceIndices": "DAE has no original FIG vertex-index mapping",
+    "slots": [
+      "uid:5e0b0b2debe05285a92a2091084d33a7"
+    ]
+  }
+}

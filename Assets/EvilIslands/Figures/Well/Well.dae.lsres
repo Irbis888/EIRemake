@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "type": "StaticMesh",
+  "uid": "e23e101fa5765d9da5bf33872bbe7dab",
+  "data": {
+    "name": "Well",
+    "source": "Assets/EvilIslands/Figures/Well/Well.dae",
+    "bakeNodes": true,
+    "importer": "EIrepack",
+    "sourceFigure": "stwe3",
+    "sourceIndices": "DAE has no original FIG vertex-index mapping",
+    "slots": [
+      "uid:f1bdb4708bdb5e209c230e3c730fc27b"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Texture",
+  "uid": "cbbfd518ca1c5517aa04a0226312627d",
+  "data": {
+    "name": "Campfire00",
+    "source": "Assets/EvilIslands/Textures/Figures/Campfire00.png"
+  }
+}

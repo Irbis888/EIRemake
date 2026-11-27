@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Material",
+  "uid": "14d35643e96f5368b26dc2ad2e160609",
+  "data": {
+    "name": "Lizardman_Material",
+    "albedo": "uid:cd01eb2a35cd5b8ab129a72753bad0e2"
+  }
+}

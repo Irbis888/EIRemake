@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Texture",
+  "uid": "79ea7b9dbad455499c03fe78a192800d",
+  "data": {
+    "name": "Pig00",
+    "source": "Assets/EvilIslands/Textures/Figures/Pig00.png"
+  }
+}

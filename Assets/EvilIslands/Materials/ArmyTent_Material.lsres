@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Material",
+  "uid": "2c08749ac730568db407a3c1a695e677",
+  "data": {
+    "name": "ArmyTent_Material",
+    "albedo": "uid:814d5d69f3b257da954c3721161fde17"
+  }
+}

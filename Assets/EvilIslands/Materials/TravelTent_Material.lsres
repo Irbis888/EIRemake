@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Material",
+  "uid": "c0dba22d98dc5db0a149ddf3776ec94a",
+  "data": {
+    "name": "TravelTent_Material",
+    "albedo": "uid:135a83988c8c53768a9d0950079923b8"
+  }
+}

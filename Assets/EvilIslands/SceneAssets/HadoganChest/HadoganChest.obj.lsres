@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "type": "StaticMesh",
+  "uid": "314d2b0741bc5a3bbb310566638f2f74",
+  "data": {
+    "name": "HadoganChest",
+    "source": "Assets/EvilIslands/SceneAssets/HadoganChest/HadoganChest.obj",
+    "bakeNodes": false,
+    "slots": [
+      "uid:301f1a2101495fbba4dc2b8a212b123b"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Material",
+  "uid": "f8c742ffb57b5bbc9ea5cc6410a4123a",
+  "data": {
+    "name": "DgunColumnRuins01_Material",
+    "albedo": "uid:e136e87f82675b60aca329352912b739"
+  }
+}

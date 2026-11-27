@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "type": "StaticMesh",
+  "uid": "4cbd6bd52ded5091bfee5ce78a12782a",
+  "data": {
+    "name": "DgunBirdRuins00",
+    "source": "Assets/EvilIslands/Figures/DgunBirdRuins00/DgunBirdRuins00.dae",
+    "bakeNodes": true,
+    "importer": "EIrepack",
+    "sourceFigure": "stst8",
+    "sourceIndices": "DAE has no original FIG vertex-index mapping",
+    "slots": [
+      "uid:f0ba601295675695a876a64867927687",
+      "uid:f0ba601295675695a876a64867927687",
+      "uid:f0ba601295675695a876a64867927687",
+      "uid:f0ba601295675695a876a64867927687",
+      "uid:f0ba601295675695a876a64867927687",
+      "uid:f0ba601295675695a876a64867927687",
+      "uid:f0ba601295675695a876a64867927687"
+    ]
+  }
+}

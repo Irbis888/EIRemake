@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Material",
+  "uid": "59b1948f61ae569ca2dcde7d403d8662",
+  "data": {
+    "name": "BigShop01_Material",
+    "albedo": "uid:21c1178807da50e892d210904011ee40"
+  }
+}

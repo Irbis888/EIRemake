@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Material",
+  "uid": "fdc00d5aed525530aa467094d7b909cc",
+  "data": {
+    "name": "Boar_Material",
+    "albedo": "uid:87209a8769885cddadbe76ebcb71f247"
+  }
+}

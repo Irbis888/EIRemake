@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Material",
+  "uid": "1e2aacd289fa581a9437ecaded1e07a3",
+  "data": {
+    "name": "HumanHouse_Material",
+    "albedo": "uid:6be175d478bb57fab8bf80b64b6d9743"
+  }
+}

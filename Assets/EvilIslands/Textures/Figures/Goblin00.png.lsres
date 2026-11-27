@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Texture",
+  "uid": "82828cc385f85569a4e813e18e9103ba",
+  "data": {
+    "name": "Goblin00",
+    "source": "Assets/EvilIslands/Textures/Figures/Goblin00.png"
+  }
+}

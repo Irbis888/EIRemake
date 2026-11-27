@@ -1,0 +1,35 @@
+{
+  "version": 2,
+  "type": "StaticMesh",
+  "uid": "771e9e73f258596aa48d3e43d3aa4fc9",
+  "data": {
+    "name": "Toad",
+    "source": "Assets/EvilIslands/Figures/Toad/Toad.dae",
+    "bakeNodes": true,
+    "importer": "EIrepack",
+    "sourceFigure": "unmoto",
+    "sourceIndices": "DAE has no original FIG vertex-index mapping",
+    "slots": [
+      "uid:710fd75c7fad5625b7ac9abfccf81791",
+      "uid:710fd75c7fad5625b7ac9abfccf81791",
+      "uid:710fd75c7fad5625b7ac9abfccf81791",
+      "uid:710fd75c7fad5625b7ac9abfccf81791",
+      "uid:710fd75c7fad5625b7ac9abfccf81791",
+      "uid:710fd75c7fad5625b7ac9abfccf81791",
+      "uid:710fd75c7fad5625b7ac9abfccf81791",
+      "uid:710fd75c7fad5625b7ac9abfccf81791",
+      "uid:710fd75c7fad5625b7ac9abfccf81791",
+      "uid:710fd75c7fad5625b7ac9abfccf81791",
+      "uid:710fd75c7fad5625b7ac9abfccf81791",
+      "uid:710fd75c7fad5625b7ac9abfccf81791",
+      "uid:710fd75c7fad5625b7ac9abfccf81791",
+      "uid:710fd75c7fad5625b7ac9abfccf81791",
+      "uid:710fd75c7fad5625b7ac9abfccf81791",
+      "uid:710fd75c7fad5625b7ac9abfccf81791",
+      "uid:710fd75c7fad5625b7ac9abfccf81791",
+      "uid:710fd75c7fad5625b7ac9abfccf81791",
+      "uid:710fd75c7fad5625b7ac9abfccf81791",
+      "uid:710fd75c7fad5625b7ac9abfccf81791"
+    ]
+  }
+}

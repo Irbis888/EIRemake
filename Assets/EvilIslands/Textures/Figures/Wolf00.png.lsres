@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Texture",
+  "uid": "77f2accaf6f854448f93685d408240f0",
+  "data": {
+    "name": "Wolf00",
+    "source": "Assets/EvilIslands/Textures/Figures/Wolf00.png"
+  }
+}

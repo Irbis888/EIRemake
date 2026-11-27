@@ -1,0 +1,35 @@
+{
+  "version": 2,
+  "type": "StaticMesh",
+  "uid": "a1339169ac8852419ef74727103a54e0",
+  "data": {
+    "name": "Boar",
+    "source": "Assets/EvilIslands/Figures/Boar/Boar.dae",
+    "bakeNodes": true,
+    "importer": "EIrepack",
+    "sourceFigure": "unanwibo",
+    "sourceIndices": "DAE has no original FIG vertex-index mapping",
+    "slots": [
+      "uid:fdc00d5aed525530aa467094d7b909cc",
+      "uid:fdc00d5aed525530aa467094d7b909cc",
+      "uid:fdc00d5aed525530aa467094d7b909cc",
+      "uid:fdc00d5aed525530aa467094d7b909cc",
+      "uid:fdc00d5aed525530aa467094d7b909cc",
+      "uid:fdc00d5aed525530aa467094d7b909cc",
+      "uid:fdc00d5aed525530aa467094d7b909cc",
+      "uid:fdc00d5aed525530aa467094d7b909cc",
+      "uid:fdc00d5aed525530aa467094d7b909cc",
+      "uid:fdc00d5aed525530aa467094d7b909cc",
+      "uid:fdc00d5aed525530aa467094d7b909cc",
+      "uid:fdc00d5aed525530aa467094d7b909cc",
+      "uid:fdc00d5aed525530aa467094d7b909cc",
+      "uid:fdc00d5aed525530aa467094d7b909cc",
+      "uid:fdc00d5aed525530aa467094d7b909cc",
+      "uid:fdc00d5aed525530aa467094d7b909cc",
+      "uid:fdc00d5aed525530aa467094d7b909cc",
+      "uid:fdc00d5aed525530aa467094d7b909cc",
+      "uid:fdc00d5aed525530aa467094d7b909cc",
+      "uid:fdc00d5aed525530aa467094d7b909cc"
+    ]
+  }
+}

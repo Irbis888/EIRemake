@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Material",
+  "uid": "9380b06fe11f5f05a60bec5dc3f388b2",
+  "data": {
+    "name": "Ogre_Material",
+    "albedo": "uid:2d99c731c78652ef8f1a9b0c2276a7d1"
+  }
+}

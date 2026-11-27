@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "type": "StaticMesh",
+  "uid": "2809978c5b915336a20bb0fc803fe90c",
+  "data": {
+    "name": "OgreHouse00",
+    "source": "Assets/EvilIslands/Figures/OgreHouse00/OgreHouse00.dae",
+    "bakeNodes": true,
+    "importer": "EIrepack",
+    "sourceFigure": "stbuho3",
+    "sourceIndices": "DAE has no original FIG vertex-index mapping",
+    "slots": [
+      "uid:d1acb34fb4a4502f88101dc1d7cff034",
+      "uid:d1acb34fb4a4502f88101dc1d7cff034",
+      "uid:d1acb34fb4a4502f88101dc1d7cff034",
+      "uid:d1acb34fb4a4502f88101dc1d7cff034"
+    ]
+  }
+}

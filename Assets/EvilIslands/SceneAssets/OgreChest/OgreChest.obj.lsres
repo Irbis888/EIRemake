@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "type": "StaticMesh",
+  "uid": "49d940e205f65c1686919050877c0e72",
+  "data": {
+    "name": "OgreChest",
+    "source": "Assets/EvilIslands/SceneAssets/OgreChest/OgreChest.obj",
+    "bakeNodes": false,
+    "slots": [
+      "uid:3140a71ef81f5def92d0ddfa8f44fcd3"
+    ]
+  }
+}

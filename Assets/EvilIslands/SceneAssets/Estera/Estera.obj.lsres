@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "type": "StaticMesh",
+  "uid": "8a5cce5c7a645658b22720c791d11962",
+  "data": {
+    "name": "Estera",
+    "source": "Assets/EvilIslands/SceneAssets/Estera/Estera.obj",
+    "bakeNodes": false,
+    "slots": [
+      "uid:dd573fdd699f5bd58e1b988854765bf9"
+    ]
+  }
+}

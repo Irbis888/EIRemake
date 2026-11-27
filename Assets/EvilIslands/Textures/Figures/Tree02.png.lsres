@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Texture",
+  "uid": "302052649ba95537a455c824e2a694d1",
+  "data": {
+    "name": "Tree02",
+    "source": "Assets/EvilIslands/Textures/Figures/Tree02.png"
+  }
+}

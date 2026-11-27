@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Material",
+  "uid": "f5b721381a645be9a99a03a0382577f9",
+  "data": {
+    "name": "Cart_Material",
+    "albedo": "uid:e78435dd59e65810960533dd597412b5"
+  }
+}

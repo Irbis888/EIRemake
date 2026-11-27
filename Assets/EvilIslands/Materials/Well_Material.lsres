@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Material",
+  "uid": "f1bdb4708bdb5e209c230e3c730fc27b",
+  "data": {
+    "name": "Well_Material",
+    "albedo": "uid:1db07f590ed255b7acf931165f0f2e9d"
+  }
+}

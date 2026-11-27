@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Material",
+  "uid": "d1acb34fb4a4502f88101dc1d7cff034",
+  "data": {
+    "name": "OgreHouse00_Material",
+    "albedo": "uid:3c707720e0c85af8a77541b4f6fb4c6e"
+  }
+}

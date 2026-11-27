@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Texture",
+  "uid": "ca8716f75ab15fcdbdd35bf6f4b12aec",
+  "data": {
+    "name": "Bridge00",
+    "source": "Assets/EvilIslands/Textures/Figures/Bridge00.png"
+  }
+}

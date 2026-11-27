@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Material",
+  "uid": "5e0b0b2debe05285a92a2091084d33a7",
+  "data": {
+    "name": "FakeBox00_Material",
+    "albedo": "uid:12f9b1b31c195010b4a969114605e6a9"
+  }
+}

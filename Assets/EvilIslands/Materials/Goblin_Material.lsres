@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Material",
+  "uid": "405bf4af3eb25cd2b49af952169bb0ae",
+  "data": {
+    "name": "Goblin_Material",
+    "albedo": "uid:82828cc385f85569a4e813e18e9103ba"
+  }
+}

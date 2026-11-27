@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Material",
+  "uid": "c2194475b4c15ce196eec663c307385d",
+  "data": {
+    "name": "StoneSetGreen00_Material",
+    "albedo": "uid:c808b39ae9f4517fbf5e91159b48ea35"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Material",
+  "uid": "dd573fdd699f5bd58e1b988854765bf9",
+  "data": {
+    "name": "Estera_Material",
+    "albedo": "uid:1e582114a2cf5fd18dff5c231a3fcdeb"
+  }
+}

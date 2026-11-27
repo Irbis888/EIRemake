@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Material",
+  "uid": "301f1a2101495fbba4dc2b8a212b123b",
+  "data": {
+    "name": "HadoganChest_Material",
+    "albedo": "uid:4dd69f704f8f5c8b846afea364aa15e2"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Texture",
+  "uid": "6be175d478bb57fab8bf80b64b6d9743",
+  "data": {
+    "name": "HumanHouse_BaseColor",
+    "source": "Assets/EvilIslands/SceneAssets/HumanHouse/HumanHouse_BaseColor.png"
+  }
+}

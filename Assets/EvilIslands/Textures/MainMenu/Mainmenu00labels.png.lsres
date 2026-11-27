@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Texture",
+  "uid": "5642f1cfc2235709935da04deea7b143",
+  "data": {
+    "name": "Mainmenu00labels",
+    "source": "Assets/EvilIslands/Textures/MainMenu/Mainmenu00labels.png"
+  }
+}

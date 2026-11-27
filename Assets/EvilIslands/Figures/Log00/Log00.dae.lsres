@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "type": "StaticMesh",
+  "uid": "eac59582742c594db4630417e167e9f6",
+  "data": {
+    "name": "Log00",
+    "source": "Assets/EvilIslands/Figures/Log00/Log00.dae",
+    "bakeNodes": true,
+    "importer": "EIrepack",
+    "sourceFigure": "nafltr20",
+    "sourceIndices": "DAE has no original FIG vertex-index mapping",
+    "slots": [
+      "uid:a4e5168d877b5014893ad4dcb0dec689"
+    ]
+  }
+}

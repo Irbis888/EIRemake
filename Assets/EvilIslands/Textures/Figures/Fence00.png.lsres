@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Texture",
+  "uid": "ba8aa9a70552501288f0cbb5712a35b5",
+  "data": {
+    "name": "Fence00",
+    "source": "Assets/EvilIslands/Textures/Figures/Fence00.png"
+  }
+}

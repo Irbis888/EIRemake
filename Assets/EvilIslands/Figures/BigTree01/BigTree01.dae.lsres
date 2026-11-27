@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "type": "StaticMesh",
+  "uid": "156b2b5e52165a83a99778594ae49a6a",
+  "data": {
+    "name": "BigTree01",
+    "source": "Assets/EvilIslands/Figures/BigTree01/BigTree01.dae",
+    "bakeNodes": true,
+    "importer": "EIrepack",
+    "sourceFigure": "nafltr76",
+    "sourceIndices": "DAE has no original FIG vertex-index mapping",
+    "slots": [
+      "uid:a4e5168d877b5014893ad4dcb0dec689",
+      "uid:a4e5168d877b5014893ad4dcb0dec689",
+      "uid:a4e5168d877b5014893ad4dcb0dec689",
+      "uid:a4e5168d877b5014893ad4dcb0dec689",
+      "uid:a4e5168d877b5014893ad4dcb0dec689",
+      "uid:a4e5168d877b5014893ad4dcb0dec689",
+      "uid:a4e5168d877b5014893ad4dcb0dec689",
+      "uid:a4e5168d877b5014893ad4dcb0dec689"
+    ]
+  }
+}

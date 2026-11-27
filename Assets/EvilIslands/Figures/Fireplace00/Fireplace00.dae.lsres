@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "type": "StaticMesh",
+  "uid": "764766109631571e938f72f062fc73e3",
+  "data": {
+    "name": "Fireplace00",
+    "source": "Assets/EvilIslands/Figures/Fireplace00/Fireplace00.dae",
+    "bakeNodes": true,
+    "importer": "EIrepack",
+    "sourceFigure": "stto8",
+    "sourceIndices": "DAE has no original FIG vertex-index mapping",
+    "slots": [
+      "uid:3b8af55663b25867b9e054e9e9796959"
+    ]
+  }
+}

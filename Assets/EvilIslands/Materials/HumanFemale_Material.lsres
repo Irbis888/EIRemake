@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Material",
+  "uid": "2c6e55178b945410b464e846cc52ad4c",
+  "data": {
+    "name": "HumanFemale_Material",
+    "albedo": "uid:da1775d31c7a5c399445191bce6102ab"
+  }
+}

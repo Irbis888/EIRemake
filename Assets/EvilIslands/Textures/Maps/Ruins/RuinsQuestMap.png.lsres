@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Texture",
+  "uid": "f6a5e99e5fcf5cfe9e3bc0f29218e369",
+  "data": {
+    "name": "RuinsQuestMap",
+    "source": "Assets/EvilIslands/Textures/Maps/Ruins/RuinsQuestMap.png"
+  }
+}

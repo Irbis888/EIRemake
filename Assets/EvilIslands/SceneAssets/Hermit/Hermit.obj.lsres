@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "type": "StaticMesh",
+  "uid": "e522ee98d2b1556ba2f698b2ea4ae8e4",
+  "data": {
+    "name": "Hermit",
+    "source": "Assets/EvilIslands/SceneAssets/Hermit/Hermit.obj",
+    "bakeNodes": false,
+    "slots": [
+      "uid:9f6443211e80524693769d90aa0cdafb"
+    ]
+  }
+}

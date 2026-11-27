@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "type": "StaticMesh",
+  "uid": "15d59aa6d25a5e74ae2829d0da576ee9",
+  "data": {
+    "name": "Altar",
+    "source": "Assets/EvilIslands/SceneAssets/Altar/Altar.obj",
+    "bakeNodes": false,
+    "slots": [
+      "uid:f2e46d587bd453468de129aea2ae838d"
+    ]
+  }
+}

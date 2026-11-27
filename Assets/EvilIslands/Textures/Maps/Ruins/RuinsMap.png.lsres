@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Texture",
+  "uid": "13ecca50d6a85651b548cd5e999c97f5",
+  "data": {
+    "name": "RuinsMap",
+    "source": "Assets/EvilIslands/Textures/Maps/Ruins/RuinsMap.png"
+  }
+}

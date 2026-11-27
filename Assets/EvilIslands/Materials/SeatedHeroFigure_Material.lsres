@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Material",
+  "uid": "c1e7f0cf35475ba491da7666b0383be7",
+  "data": {
+    "name": "SeatedHeroFigure_Material",
+    "albedo": "uid:6335be6297c35c1984ab7fb0dd73579d"
+  }
+}

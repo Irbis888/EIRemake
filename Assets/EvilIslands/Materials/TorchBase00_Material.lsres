@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Material",
+  "uid": "3b8af55663b25867b9e054e9e9796959",
+  "data": {
+    "name": "TorchBase00_Material",
+    "albedo": "uid:9c0bae01d89f5a1f9bd15224c05486dd"
+  }
+}

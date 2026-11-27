@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Material",
+  "uid": "e55e131456cf5973bf9be7f300b3a0d7",
+  "data": {
+    "name": "DgunDragon01_Material",
+    "albedo": "uid:5e96cd3babeb5af38e94bf27acd934b8"
+  }
+}

@@ -1,0 +1,18 @@
+rotation_frames_count: 2
+rotation_frames:
+  - w: 1.0
+    x: -0.0
+    y: -0.0
+    z: -0.0
+  - w: 1.0
+    x: -0.0
+    y: -0.0
+    z: -0.0
+translation_frames_count: 2
+translation_frames:
+  - x: 2.236629370599985e-08
+    y: -3.00992610391404e-07
+    z: 0.2116934061050415
+  - x: 2.236629370599985e-08
+    y: -3.00992610391404e-07
+    z: 0.2116934061050415

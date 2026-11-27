@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Texture",
+  "uid": "21c1178807da50e892d210904011ee40",
+  "data": {
+    "name": "BigShop01",
+    "source": "Assets/EvilIslands/Textures/Figures/BigShop01.png"
+  }
+}

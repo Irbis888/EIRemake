@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Material",
+  "uid": "f2e46d587bd453468de129aea2ae838d",
+  "data": {
+    "name": "Altar_Material",
+    "albedo": "uid:079d44fd85b356c2b241ef79c547e4c7"
+  }
+}

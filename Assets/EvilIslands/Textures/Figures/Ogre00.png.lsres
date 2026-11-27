@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Texture",
+  "uid": "dbe8a58f7184569da5697eed4db1fcfa",
+  "data": {
+    "name": "Ogre00",
+    "source": "Assets/EvilIslands/Textures/Figures/Ogre00.png"
+  }
+}

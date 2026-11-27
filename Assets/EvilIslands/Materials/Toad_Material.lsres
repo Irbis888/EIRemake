@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Material",
+  "uid": "710fd75c7fad5625b7ac9abfccf81791",
+  "data": {
+    "name": "Toad_Material",
+    "albedo": "uid:aef244194df7502784e2bac0ffd7d3dc"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Texture",
+  "uid": "1e10afc3afdd5474b956b1464ec618e9",
+  "data": {
+    "name": "Banshee00",
+    "source": "Assets/EvilIslands/Textures/Figures/Banshee00.png"
+  }
+}

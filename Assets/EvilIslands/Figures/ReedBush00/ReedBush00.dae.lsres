@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "type": "StaticMesh",
+  "uid": "1e42aca54d2d5a8fa9f8c271297e0935",
+  "data": {
+    "name": "ReedBush00",
+    "source": "Assets/EvilIslands/Figures/ReedBush00/ReedBush00.dae",
+    "bakeNodes": true,
+    "importer": "EIrepack",
+    "sourceFigure": "naflbu7",
+    "sourceIndices": "DAE has no original FIG vertex-index mapping",
+    "slots": [
+      "uid:a4e5168d877b5014893ad4dcb0dec689"
+    ]
+  }
+}

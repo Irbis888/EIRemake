@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Material",
+  "uid": "5f04f8799d795273b588cc33272dc190",
+  "data": {
+    "name": "Stone_Material",
+    "albedo": "uid:2e9a13d44db6568d8ef719e4431019fc"
+  }
+}

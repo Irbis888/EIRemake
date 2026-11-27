@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Material",
+  "uid": "ae6c4e77a8c35929ba1a6fe95fa10f19",
+  "data": {
+    "name": "MainMenuTerrain_Material",
+    "albedo": "uid:722b5809e7e359f5970de8d2e92231ba"
+  }
+}

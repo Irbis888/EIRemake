@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Texture",
+  "uid": "d3b54f36ef27513cadb92aae921b1353",
+  "data": {
+    "name": "KanianHouse_BaseColor",
+    "source": "Assets/EvilIslands/SceneAssets/KanianHouse/KanianHouse_BaseColor.png"
+  }
+}

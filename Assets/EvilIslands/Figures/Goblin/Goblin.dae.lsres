@@ -1,0 +1,35 @@
+{
+  "version": 2,
+  "type": "StaticMesh",
+  "uid": "aacdfb7c54945716992cd91788e987bf",
+  "data": {
+    "name": "Goblin",
+    "source": "Assets/EvilIslands/Figures/Goblin/Goblin.dae",
+    "bakeNodes": true,
+    "importer": "EIrepack",
+    "sourceFigure": "unmogo",
+    "sourceIndices": "DAE has no original FIG vertex-index mapping",
+    "slots": [
+      "uid:405bf4af3eb25cd2b49af952169bb0ae",
+      "uid:405bf4af3eb25cd2b49af952169bb0ae",
+      "uid:405bf4af3eb25cd2b49af952169bb0ae",
+      "uid:405bf4af3eb25cd2b49af952169bb0ae",
+      "uid:405bf4af3eb25cd2b49af952169bb0ae",
+      "uid:405bf4af3eb25cd2b49af952169bb0ae",
+      "uid:405bf4af3eb25cd2b49af952169bb0ae",
+      "uid:405bf4af3eb25cd2b49af952169bb0ae",
+      "uid:405bf4af3eb25cd2b49af952169bb0ae",
+      "uid:405bf4af3eb25cd2b49af952169bb0ae",
+      "uid:405bf4af3eb25cd2b49af952169bb0ae",
+      "uid:405bf4af3eb25cd2b49af952169bb0ae",
+      "uid:405bf4af3eb25cd2b49af952169bb0ae",
+      "uid:405bf4af3eb25cd2b49af952169bb0ae",
+      "uid:405bf4af3eb25cd2b49af952169bb0ae",
+      "uid:405bf4af3eb25cd2b49af952169bb0ae",
+      "uid:405bf4af3eb25cd2b49af952169bb0ae",
+      "uid:405bf4af3eb25cd2b49af952169bb0ae",
+      "uid:405bf4af3eb25cd2b49af952169bb0ae",
+      "uid:405bf4af3eb25cd2b49af952169bb0ae"
+    ]
+  }
+}

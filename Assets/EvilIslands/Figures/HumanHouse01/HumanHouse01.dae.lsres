@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "type": "StaticMesh",
+  "uid": "fde75f8b46255a1fbfcfc82cba500dd0",
+  "data": {
+    "name": "HumanHouse01",
+    "source": "Assets/EvilIslands/Figures/HumanHouse01/HumanHouse01.dae",
+    "bakeNodes": true,
+    "importer": "EIrepack",
+    "sourceFigure": "stbuho7",
+    "sourceIndices": "DAE has no original FIG vertex-index mapping",
+    "slots": [
+      "uid:3f5734d66d3c5f679da099938782837f"
+    ]
+  }
+}

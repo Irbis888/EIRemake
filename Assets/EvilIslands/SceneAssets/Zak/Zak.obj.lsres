@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "type": "StaticMesh",
+  "uid": "33908e39397e5219aa3bb5f5bb4b91c3",
+  "data": {
+    "name": "Zak",
+    "source": "Assets/EvilIslands/SceneAssets/Zak/Zak.obj",
+    "bakeNodes": false,
+    "slots": [
+      "uid:5078be48f6a652ec9d0867367e7060ff"
+    ]
+  }
+}

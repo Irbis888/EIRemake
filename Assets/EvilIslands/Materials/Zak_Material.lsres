@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Material",
+  "uid": "5078be48f6a652ec9d0867367e7060ff",
+  "data": {
+    "name": "Zak_Material",
+    "albedo": "uid:9849076e900e51f9881716f0aaca540a"
+  }
+}

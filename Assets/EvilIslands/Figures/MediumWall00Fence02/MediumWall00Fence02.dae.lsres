@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "type": "StaticMesh",
+  "uid": "4dc32b04ab9f536690d4499b3bd4bd60",
+  "data": {
+    "name": "MediumWall00Fence02",
+    "source": "Assets/EvilIslands/Figures/MediumWall00Fence02/MediumWall00Fence02.dae",
+    "bakeNodes": true,
+    "importer": "EIrepack",
+    "sourceFigure": "stwame1",
+    "sourceIndices": "DAE has no original FIG vertex-index mapping",
+    "slots": [
+      "uid:45b425e09f655b0f9dbdd2bb5b3573d3"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Material",
+  "uid": "25efe2a4722353c783e1022f4e751748",
+  "data": {
+    "name": "Ruins00_Material",
+    "albedo": "uid:c73c63a474c35be3ab2622edef4e86b2"
+  }
+}

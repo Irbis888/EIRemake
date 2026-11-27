@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "type": "StaticMesh",
+  "uid": "06195bcad72e55b885c424cb4f48e776",
+  "data": {
+    "name": "Well",
+    "source": "Assets/EvilIslands/SceneAssets/Well/Well.obj",
+    "bakeNodes": false,
+    "slots": [
+      "uid:ae00a5b751785c468163e70cc20712ad"
+    ]
+  }
+}

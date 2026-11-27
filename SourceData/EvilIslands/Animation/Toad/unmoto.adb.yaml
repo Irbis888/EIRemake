@@ -1,0 +1,187 @@
+model_name: "Toad"
+actions_count: 7
+minimal_height: 0.12999999523162842
+average_height: 0.3100000023841858
+maximal_height: 0.44999998807907104
+actions:
+  - action_name: "uattack"
+    action_number: 0
+    weapons: NONE
+    allowed_states: ATTACK
+    action_type:
+      type: ATTACK
+      modifier: 10
+    animation_stage: UNIQUE
+    action_forms:
+      - STEPS
+      - HIT
+      - SFXES
+    action_probability: 100
+    animation_length: 49
+    movement_speed: 0.0
+    show_hide_frame_1: 0
+    show_hide_frame_2: 0
+    sound_frame_1: 9
+    sound_frame_2: 14
+    sound_frame_3: 19
+    sound_frame_4: 36
+    hit_frame: 24
+    special_sound_frame: 22
+    sound_id_1: 1
+    sound_id_2: 2
+    sound_id_3: 0
+    sound_id_4: 0
+  - action_name: "udeath01"
+    action_number: 1
+    weapons: NONE
+    allowed_states: ATTACK
+    action_type:
+      type: DEATH
+      modifier: 24
+    animation_stage: UNIQUE
+    action_forms:
+      - HIT
+      - SFXES
+    action_probability: 100
+    animation_length: 8
+    movement_speed: 0.0
+    show_hide_frame_1: 0
+    show_hide_frame_2: 0
+    sound_frame_1: 0
+    sound_frame_2: 0
+    sound_frame_3: 0
+    sound_frame_4: 0
+    hit_frame: 6
+    special_sound_frame: 1
+    sound_id_1: 1
+    sound_id_2: 0
+    sound_id_3: 0
+    sound_id_4: 0
+  - action_name: "udeath02"
+    action_number: 2
+    weapons: NONE
+    allowed_states: ATTACK
+    action_type:
+      type: DEATH
+      modifier: 25
+    animation_stage: UNIQUE
+    action_forms:
+      - HIT
+      - SFXES
+    action_probability: 100
+    animation_length: 12
+    movement_speed: 0.0
+    show_hide_frame_1: 0
+    show_hide_frame_2: 0
+    sound_frame_1: 0
+    sound_frame_2: 0
+    sound_frame_3: 0
+    sound_frame_4: 0
+    hit_frame: 9
+    special_sound_frame: 1
+    sound_id_1: 1
+    sound_id_2: 0
+    sound_id_3: 0
+    sound_id_4: 0
+  - action_name: "cidle"
+    action_number: 3
+    weapons: NONE
+    allowed_states: ATTACK
+    action_type:
+      type: IDLE
+      modifier: 1
+    animation_stage: CYCLE
+    action_forms:
+      - HIT
+      - SFXES
+    action_probability: 100
+    animation_length: 35
+    movement_speed: 0.0
+    show_hide_frame_1: 0
+    show_hide_frame_2: 0
+    sound_frame_1: 0
+    sound_frame_2: 0
+    sound_frame_3: 0
+    sound_frame_4: 0
+    hit_frame: 5
+    special_sound_frame: 1
+    sound_id_1: 1
+    sound_id_2: 0
+    sound_id_3: 0
+    sound_id_4: 0
+  - action_name: "cwalk"
+    action_number: 4
+    weapons: NONE
+    allowed_states: ATTACK
+    action_type:
+      type: WALK
+      modifier: 0
+    animation_stage: CYCLE
+    action_forms:
+      - STEPS
+    action_probability: 100
+    animation_length: 14
+    movement_speed: 1.9778571128845215
+    show_hide_frame_1: 0
+    show_hide_frame_2: 0
+    sound_frame_1: 2
+    sound_frame_2: 7
+    sound_frame_3: 9
+    sound_frame_4: 14
+    hit_frame: 0
+    special_sound_frame: 0
+    sound_id_1: 0
+    sound_id_2: 0
+    sound_id_3: 0
+    sound_id_4: 0
+  - action_name: "crun"
+    action_number: 5
+    weapons: NONE
+    allowed_states: ATTACK
+    action_type:
+      type: RUN
+      modifier: 0
+    animation_stage: CYCLE
+    action_forms: NONE
+    action_probability: 100
+    animation_length: 9
+    movement_speed: 8.053333282470703
+    show_hide_frame_1: 0
+    show_hide_frame_2: 0
+    sound_frame_1: 0
+    sound_frame_2: 0
+    sound_frame_3: 0
+    sound_frame_4: 0
+    hit_frame: 0
+    special_sound_frame: 0
+    sound_id_1: 0
+    sound_id_2: 0
+    sound_id_3: 0
+    sound_id_4: 0
+  - action_name: "uhit"
+    action_number: 6
+    weapons: NONE
+    allowed_states: ATTACK
+    action_type:
+      type: SUFFER
+      modifier: 24
+    animation_stage: UNIQUE
+    action_forms:
+      - STEPS
+      - HIT
+      - SFXES
+    action_probability: 100
+    animation_length: 12
+    movement_speed: 0.0
+    show_hide_frame_1: 0
+    show_hide_frame_2: 0
+    sound_frame_1: 7
+    sound_frame_2: 9
+    sound_frame_3: 0
+    sound_frame_4: 0
+    hit_frame: 3
+    special_sound_frame: 1
+    sound_id_1: 1
+    sound_id_2: 0
+    sound_id_3: 0
+    sound_id_4: 0

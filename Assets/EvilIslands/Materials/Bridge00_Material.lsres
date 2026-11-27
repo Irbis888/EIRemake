@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "type": "Material",
+  "uid": "332e0c43e34c52e09c431361c5efed87",
+  "data": {
+    "name": "Bridge00_Material",
+    "albedo": "uid:ca8716f75ab15fcdbdd35bf6f4b12aec"
+  }
+}
