@@ -2,7 +2,7 @@
   {
     "character": "Зак",
     "key": "Zak",
-    "source": "C:\\GOG Games\\repack-out\\Res\\figures\\unhuma\\unhuma.dae",
+    "source": "C:/GOG Games/Evil Islands/Res/figures.res: unhuma.mod + unhuma.bon",
     "node": "unhuma",
     "pose": "source bind/default pose; no animation",
     "geometryParts": 16,
@@ -15,19 +15,44 @@
     ],
     "bounds": {
       "min": [
-        -0.542537,
-        -0.541898,
-        -0.11043
+        -0.832551062,
+        -0.980758727,
+        -0.149150938
       ],
       "max": [
-        0.548641,
-        0.555811,
-        0.117281
+        0.834750175,
+        0.807654858,
+        0.199856922
       ],
       "vertices": 2694,
       "triangles": 898
     },
-    "displayHeight": 2.0
+    "displayHeight": 1.788414,
+    "equipmentParts": [
+      "hp",
+      "bd",
+      "hd",
+      "hr.01",
+      "lh1",
+      "lh2",
+      "lh3",
+      "rh1",
+      "rh2",
+      "rh3",
+      "ll1",
+      "ll2",
+      "ll3",
+      "rl1",
+      "rl2",
+      "rl3"
+    ],
+    "complection": [
+      0.35,
+      0.2,
+      0.9
+    ],
+    "complectionSource": "C:/GOG Games/repack-out/Res/database/units.udb.csv: monster prototypes, Human Hero",
+    "complectionNotes": "Baked by EIrepack in bind pose from FIG vertex variants and BON part offsets."
   },
   {
     "character": "Людоед",
@@ -96,19 +121,19 @@
     ],
     "bounds": {
       "min": [
-        -0.706311,
-        -0.663909,
-        -0.155818
+        -0.706310868,
+        -0.66390872,
+        -0.155817896
       ],
       "max": [
-        0.699757,
-        0.809332,
-        0.229633
+        0.699756801,
+        0.809331894,
+        0.229633272
       ],
       "vertices": 3042,
       "triangles": 1014
     },
-    "displayHeight": 1.8,
+    "displayHeight": 1.473241,
     "equipmentGeometrySource": "C:/GOG Games/Evil Islands/Res/figures.res: unhufe.mod + unhufe.bon",
     "equipmentComplection": [
       0.8999999761581421,
@@ -133,6 +158,13 @@
       "rl2.armor07",
       "rl3"
     ],
-    "equipmentNotes": "Restored tiger-hide helmet and plate (armor04), leather leggings (armor07), retaining the original map complection, bind pose, material and entity transforms. Covered body segments replaced by equipment geometry."
+    "equipmentNotes": "Restored tiger-hide helmet and plate (armor04), leather leggings (armor07), retaining the original map complection, bind pose, material and entity transforms. Covered body segments replaced by equipment geometry.",
+    "complection": [
+      0.9,
+      0.0,
+      0.39
+    ],
+    "complectionSource": "C:/GOG Games/repack-out/Maps/bz2g.mob.yaml: Witch, NID 1000066007, OBJCOMPLECTION",
+    "complectionNotes": "Verified all 1014 triangles against EIrepack FIG/BON geometry with map coefficients and the listed equipment parts."
   }
 ]
